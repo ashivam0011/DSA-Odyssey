@@ -1,0 +1,29 @@
+# Cursor IDE files
+.cursor/
+
+# IDE files
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.gitconfig
+
+# Other
+.ipython/
+.minikube/
+
